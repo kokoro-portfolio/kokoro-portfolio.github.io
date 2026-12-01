@@ -1,0 +1,905 @@
+
+/* =====================================
+   共通設定
+===================================== */
+
+html {
+    scroll-behavior: smooth;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-weight: bold;
+    letter-spacing: 0.1em;
+    font-family:"ヒラギノ角ゴ Pro W3", "MS ゴシック", "MS Gothic" sans-serif;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+div {
+    overflow: hidden;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+a {
+    cursor: pointer;
+}
+
+p {
+    line-height: 1.5;
+    margin-top: 2px;
+    margin-bottom: 2px;
+}
+
+
+/* =====================================
+   レスポンシブ背景画像
+===================================== */
+
+@media (max-width: 600px) {
+    .responsive-image {
+        background-image: url('small-image.jpg');
+    }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+    .responsive-image {
+        background-image: url('medium-image.jpg');
+    }
+}
+
+@media (min-width: 901px) {
+    .responsive-image {
+        background-image: url('large-image.jpg');
+    }
+}
+
+
+/* =====================================
+   ページ共通
+===================================== */
+
+.page {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.box {
+    overflow-wrap: break-word;
+}
+
+.center {
+    width: 800px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+
+/* =====================================
+   文字サイズ
+===================================== */
+
+.title {
+    font-size: 40px;
+    color: #000000;
+}
+
+.title2 {
+    font-size: 20px;
+    color: #000000;
+}
+
+.title3 {
+    font-size: 30px;
+    color: #000000;
+}
+
+.title4 {
+    font-size: 13px;
+    color: #000000;
+}
+
+.title5 {
+    font-size: 12px;
+    color: #696969;
+}
+
+
+/* =====================================
+   TOPへ戻るボタン
+===================================== */
+
+#return-to-top {
+    position: fixed;
+    bottom: 10px;
+    right: 60px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 80px;
+    color: #000000;
+}
+
+
+/* =====================================
+   余白
+===================================== */
+
+.blank,
+.blank2,
+.blank3 {
+    width: 100%;
+    max-width: 1200px;
+    background-color: #ffffff;
+    margin: 0 auto;
+}
+
+.blank {
+    height: 30px;
+}
+
+.blank2 {
+    height: 10px;
+}
+
+.blank3 {
+    height: 15px;
+}
+
+
+/* =====================================
+   共通ボックス
+===================================== */
+
+.box1 {
+    width: 100%;
+    max-width: 1200px;
+    height: 800px;
+    background-color: #ffffff;
+    margin: 0 auto;
+}
+
+.box2 {
+    width: 100%;
+    max-width: 1200px;
+    background-color: #ffffff;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.box3 {
+    float: left;
+    width: 400px;
+    max-width: 400px;
+    height: 500px;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    padding: 20px;
+}
+
+.box4 {
+    width: 800px;
+    height: 500px;
+    margin: 0 auto;
+    border: 10px solid #000000;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.box5 {
+    width: 200px;
+    height: 430px;
+    background-color: #ffffff;
+}
+
+.box6 {
+    top: 300px;
+    left: 0;
+    text-align: left;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.box7 {
+    width: 1000px;
+    height: 220px;
+    margin: 0 auto;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.box8 {
+    width: 300px;
+    height: 220px;
+    background-color: #ffffff;
+}
+
+.box9 {
+    width: 800px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.box10 {
+    width: 250px;
+    height: 250px;
+    background-color: #ffffff;
+}
+
+
+/* =====================================
+   枠線
+===================================== */
+
+.border {
+    border: 10px solid #000000;
+}
+
+.border-left {
+    border-left: 10px solid #000000;
+    border-right: 0 solid #000000;
+    border-top: 10px solid #000000;
+    border-bottom: 10px solid #000000;
+}
+
+.border-right {
+    border-left: 0 solid #000000;
+    border-right: 10px solid #000000;
+    border-top: 10px solid #000000;
+    border-bottom: 10px solid #000000;
+}
+
+
+/* =====================================
+   ホバーアニメーション
+===================================== */
+
+.hvr-grow {
+    display: inline-block;
+    vertical-align: middle;
+    -webkit-transform: perspective(1px) translateZ(0);
+    transform: perspective(1px) translateZ(0);
+    box-shadow: 0 0 1px transparent;
+    -webkit-transition-duration: 0.3s;
+    transition-duration: 0.3s;
+    -webkit-transition-property: transform;
+    transition-property: transform;
+}
+
+.hvr-grow:hover,
+.hvr-grow:focus,
+.hvr-grow:active {
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+}
+
+
+/* Grow Shadow */
+
+.hvr-grow-shadow {
+    display: inline-block;
+    vertical-align: middle;
+    -webkit-transform: perspective(1px) translateZ(0);
+    transform: perspective(1px) translateZ(0);
+    box-shadow: 0 0 1px transparent;
+    -webkit-transition-duration: 0.3s;
+    transition-duration: 0.3s;
+    -webkit-transition-property: box-shadow, transform;
+    transition-property: box-shadow, transform;
+}
+
+.hvr-grow-shadow:hover,
+.hvr-grow-shadow:focus,
+.hvr-grow-shadow:active {
+    box-shadow: 0 10px 10px -10px rgba(0, 0, 0, 0.5);
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+}
+
+
+/* =====================================
+   ME
+===================================== */
+
+.me {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.me img {
+    width: 200px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.me h2 {
+    margin: -10px 0;
+    font-size: 24px;
+}
+
+.me .job {
+    margin: 10px 0 0;
+}
+
+.me .profile {
+    margin: 20px 0;
+    line-height: 1.2;
+    font-size: 15px;
+    text-align: left;
+}
+
+
+/* =====================================
+   WORKS
+===================================== */
+
+/* PC版配置 */
+
+.works-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.works-item {
+    width: calc((100% - 40px) / 3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.works-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+}
+
+
+/* =====================================
+   GALLERY
+===================================== */
+
+/* 横線 */
+
+.gallery-line {
+    width: 800px;
+    max-width: 90%;
+    height: 10px;
+    background-color: #000000;
+    margin: 0 auto;
+}
+
+/* 画像一覧 */
+
+.gallery-grid {
+    width: 800px;
+    max-width: 100%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+/* 画像の枠 */
+
+.gallery-grid .box10 {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+}
+
+/* サムネイル画像 */
+
+.gallery-img,
+.gallery-grid .box10 .gallery-img {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none;
+    object-fit: cover;
+    object-position: center;
+    padding: 0;
+    margin: 0;
+    transition: transform 0.3s;
+}
+
+/* マウスを乗せたとき */
+
+.gallery-img:hover {
+    transform: scale(1.05);
+}
+
+
+/* =====================================
+   GALLERY 拡大表示画面
+===================================== */
+
+.gallery-modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    top: 0;
+    left: 0;
+    width: 100%;
+    max-width: none;
+    height: 100vh;
+    height: 100dvh;
+    margin: 0;
+    padding: 50px 70px;
+    background-color: rgba(0, 0, 0, 0.85);
+    justify-content: center;
+    align-items: center;
+}
+
+/* 表示状態 */
+
+.gallery-modal.active {
+    display: flex;
+}
+
+/* 拡大画像 */
+
+#galleryModalImg {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+/* 閉じるボタン */
+
+.gallery-close {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 45px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+/* 左右の矢印 */
+
+.gallery-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.3);
+    color: #ffffff;
+    border: none;
+    font-size: 35px;
+    padding: 15px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.gallery-prev {
+    left: 10px;
+}
+
+.gallery-next {
+    right: 10px;
+}
+
+/* ボタンのホバー */
+
+.gallery-close:hover,
+.gallery-arrow:hover {
+    color: #aaaaaa;
+}
+
+
+/* =====================================
+   スマートフォン向け設定
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+    /* 全体 */
+
+    body {
+        font-size: 14px;
+        letter-spacing: 0.05em;
+    }
+
+    .page {
+        width: 100%;
+        padding: 0 10px;
+    }
+
+    div {
+        max-width: 100%;
+    }
+
+
+    /* =====================================
+       文字サイズ
+    ===================================== */
+
+    .title {
+        font-size: 30px;
+    }
+
+    .title2 {
+        font-size: 12px;
+        white-space: nowrap;
+        letter-spacing: 0;
+    }
+
+    .title3 {
+        font-size: 23px;
+    }
+
+    .title4,
+    .title5 {
+        font-size: 11px;
+    }
+
+
+    /* =====================================
+       TOP
+    ===================================== */
+
+    .box1 {
+        height: 500px;
+        position: relative;
+    }
+
+    .box1 > div {
+        position: absolute !important;
+        width: auto !important;
+        top: 80px !important;
+        left: 20px !important;
+        right: 10px;
+    }
+
+
+    /* =====================================
+       ME
+    ===================================== */
+
+    .box2 {
+        height: auto !important;
+        padding-bottom: 40px;
+    }
+
+    .box1 + .box2 {
+        margin-top: 250px;
+    }
+
+    .center {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .box3 {
+        float: none;
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        min-height: 430px;
+        padding: 20px;
+        border: 10px solid #000000;
+    }
+
+    .box3 img {
+        max-width: 80%;
+        height: auto;
+    }
+
+    /* プロフィール説明文 */
+
+    .box3 > div[style*="top:330px"] {
+        position: static !important;
+        width: 100%;
+        padding: 20px 10px 0 !important;
+        text-align: left;
+    }
+
+    /* 右側の装飾線 */
+
+    .box3 > div[style*="height:440px"] {
+        display: none;
+    }
+
+    /* MEとSKILLの間隔 */
+
+    .box2:has(.box3) {
+        padding-bottom: 100px;
+    }
+
+    /* MEの枠線調整 */
+
+    .box3.border-left {
+        border-bottom: none;
+    }
+
+    .box3.border-right {
+        border-top: none;
+    }
+
+
+    /* =====================================
+       SKILL
+    ===================================== */
+
+    .box4 {
+        width: 100%;
+        height: auto;
+        padding: 20px 10px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    /* SKILLの最初と最後の空白を削除 */
+
+    .box4 > div[style*="width:1px"] {
+        display: none;
+    }
+
+    .box5 {
+        width: 100%;
+        max-width: 250px;
+        height: auto;
+        min-height: 300px;
+        position: relative;
+    }
+
+    .box5 img {
+        max-width: 70%;
+        height: auto;
+    }
+
+    .box6 {
+        position: static !important;
+        padding: 10px;
+        text-align: center;
+    }
+
+    /* SKILLの区切り線 */
+
+    .box4 > div[style*="background-color:#000000"] {
+        width: 80% !important;
+        height: 3px !important;
+    }
+
+    /* SKILLとWORKSの間隔 */
+
+    .box2:has(.box4) {
+        padding-bottom: 100px;
+    }
+
+
+    /* =====================================
+       WORKS
+    ===================================== */
+
+    .box7 {
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .box8 {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+        min-height: 180px;
+    }
+
+    .box8 img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    /* WORKSの横線 */
+
+    .box2 > div[style*="width: 1000px"] {
+        width: 90% !important;
+    }
+
+    /* WORKSの配置 */
+
+    .works-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .works-item {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .works-item .box8 {
+        width: 100%;
+        height: auto;
+    }
+
+    /* WORKS 区切り線 */
+
+    .works-divider {
+        display: block;
+        width: 85%;
+        height: 2px;
+        background-color: #000000;
+        margin: 10px auto 40px;
+    }
+
+    /* 作品ごとの説明部分 */
+
+    .works-item .box8:last-child {
+        height: auto;
+        min-height: 0;
+    }
+
+    /* WORKS：画像と説明文の間隔 */
+
+    .works-item > br {
+        display: none;
+    }
+
+    .works-item > .box8:nth-of-type(2) {
+        margin-top: 5px;
+    }
+
+
+    /* =====================================
+       GALLERY
+    ===================================== */
+
+    .box9 {
+        width: 100%;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .box10 {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+    }
+
+    .box10 img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    /* GALLERYの横線 */
+
+    .box2 > div[style*="width: 800px"] {
+        width: 90% !important;
+    }
+
+    /* 画像一覧：スマホでも横2列 */
+
+    .gallery-grid {
+        width: 100%;
+        max-width: 500px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        padding: 0 10px;
+    }
+
+    .gallery-grid .box10 {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+    }
+
+    .gallery-grid .box10 .gallery-img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover;
+    }
+
+    /* 拡大表示画面 */
+
+    .gallery-modal {
+        padding: 60px 45px;
+    }
+
+    #galleryModalImg {
+        max-width: 100%;
+        max-height: 80%;
+    }
+
+    /* 矢印 */
+
+    .gallery-arrow {
+        font-size: 23px;
+        padding: 8px;
+    }
+
+    .gallery-prev {
+        left: 2px;
+    }
+
+    .gallery-next {
+        right: 2px;
+    }
+
+    /* 閉じるボタン */
+
+    .gallery-close {
+        top: 5px;
+        right: 12px;
+        font-size: 38px;
+    }
+
+
+    /* =====================================
+       余白・その他
+    ===================================== */
+
+    .blank {
+        height: 20px;
+    }
+
+    .blank2,
+    .blank3 {
+        height: 10px;
+    }
+
+    /* TOPへ戻るボタン */
+
+    #return-to-top {
+        right: 15px;
+        bottom: 15px;
+        font-size: 35px;
+        padding: 5px 10px;
+    }
+
+}
