@@ -1,0 +1,295 @@
+/* =====================================
+   共通設定
+===================================== */
+
+html {
+    scroll-behavior: smooth;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-weight: bold;
+    letter-spacing: 0.1em;
+    font-family: "ヒラギノ角ゴ Pro W3", sans-serif;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+div {
+    overflow: hidden;
+    width: 100%;
+    margin: 0 auto;
+}
+
+a {
+    cursor: pointer;
+}
+
+p {
+    line-height: 1.5;
+    margin-top: 2px;
+    margin-bottom: 2px;
+}
+
+/* =====================================
+   ページ共通
+===================================== */
+
+.page {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.box {
+    overflow-wrap: break-word;
+}
+
+.center {
+    width: 800px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+/* =====================================
+   余白
+===================================== */
+
+.blank {
+    width: 100%;
+    max-width: 1200px;
+    background-color: #ffffff;
+    margin: 0 auto;
+    height: 30px;
+}
+
+/* =====================================
+   WORKS 詳細ページ
+===================================== */
+
+/* 左右2分割 */
+
+.works-detail {
+    width: 100%;
+    max-width: 1000px;
+    min-height: 500px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 20px;
+}
+
+/* 左側：画像 */
+
+.works-detail-image {
+    width: 100%;
+    height: 100%;
+    min-height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.works-detail-image img {
+    display: block;
+    width: 100%;
+    height: 600px;
+    object-fit: contain;
+}
+
+/* 右側：コンテンツ全体 */
+
+.works-detail-content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+}
+
+/* 右側の各コンテンツ */
+
+.works-detail-title,
+.works-detail-description,
+.works-detail-info,
+.works-detail-extra {
+    width: 100%;
+    padding: 10px 20px;
+    background-color: #ffffff;
+    text-align: left;
+}
+
+.works-detail-title .title {
+    font-size: 32px;
+}
+
+/* コンテンツ分類の余白 */
+.works-detail-title p:not(.title) {
+    margin-bottom: 0;
+}
+
+.works-detail-title .title {
+    margin-top: 0;
+    margin-bottom: 0px;
+}
+
+/* タイトル部分の下の余白 */
+.works-detail-title {
+    padding-bottom: 0;
+}
+
+.works-detail-title .title {
+    margin-bottom: 0px;
+}
+
+/* 説明文部分の上の余白 */
+.works-detail-description h4 {
+    margin-top: 0;
+}
+
+/*文字の下の線*/
+.works-detail-description h4 {
+    display: inline-block;
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.works-detail-description h4::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -20px;
+    width: 100%;
+    height: 8px;
+    background-color: #000000;
+}
+
+/* 見出し */
+
+.works-detail-content h2 {
+    font-size: 20px;
+    margin: 0 0 15px;
+}
+
+/* 文章 */
+
+.works-detail-content p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* ボタンの配置 */
+.works-detail-button {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+/* ボタンのデザイン */
+.works-detail-button a {
+    display: inline-block;
+    padding: 10px 25px;
+    background-color: #ff0000;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+/* マウスオーバー */
+.works-detail-button a:hover {
+    background-color: #c50000;
+}
+
+/* 一覧に戻るボタン */
+.works-detail-button a:first-child {
+    background-color: #000000;
+}
+
+/* 一覧に戻るボタンのマウスオーバー */
+.works-detail-button a:first-child:hover {
+    background-color: #777777;
+}
+
+/* =====================================
+   ホバーアニメーション
+===================================== */
+
+.hvr-grow {
+    display: inline-block;
+    vertical-align: middle;
+    -webkit-transform: perspective(1px) translateZ(0);
+    transform: perspective(1px) translateZ(0);
+    box-shadow: 0 0 1px transparent;
+    -webkit-transition-duration: 0.3s;
+    transition-duration: 0.3s;
+    -webkit-transition-property: transform;
+    transition-property: transform;
+}
+
+.hvr-grow:hover,
+.hvr-grow:focus,
+.hvr-grow:active {
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+}
+
+
+/* =====================================
+   スマートフォン
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+    .works-detail {
+        width: 100%;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 10px;
+    }
+
+    .works-detail-image {
+        min-height: 0;
+        height: auto;
+    }
+
+    .works-detail-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .works-detail-content {
+        gap: 15px;
+    }
+
+    .works-detail-title,
+    .works-detail-description,
+    .works-detail-info,
+    .works-detail-extra {
+        padding: 15px;
+    }
+
+    
+
+}
