@@ -900,6 +900,7 @@ p {
         bottom: 15px;
         font-size: 35px;
         padding: 5px 10px;
+        z-index: 100;
     }
 
 }
