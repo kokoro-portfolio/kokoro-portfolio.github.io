@@ -232,6 +232,13 @@ p {
     background-color: #777777;
 }
 
+/* PC版では改行しない */
+/* PC版では横並び */
+.works-detail-title .title .title-sub {
+    display: inline !important;
+    margin-left: 10px;
+}
+
 /* =====================================
    ホバーアニメーション
 ===================================== */
@@ -290,6 +297,9 @@ p {
         padding: 15px;
     }
 
-    
-
+    /* スマホ版のみタイトルを改行 */
+    .works-detail-title .title .title-sub {
+        display: block !important;
+        margin-left: 0 !important;
+    }
 }
